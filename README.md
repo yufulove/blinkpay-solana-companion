@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](./LICENSE)
 
 > **Powered by CoinGecko API** · Built as a standalone consumer Web3 super-app companion for everyday Solana wallet users, Telegram group chats, and Solana Actions/Blinks.  
-> 🎥 **1080p Walkthrough Video**: **[Watch / Download `blinkpay_check_demo.mp4` (v1.0.0 Release)](https://github.com/yufulove/blinkpay-solana-companion/releases/tag/v1.0.0)**
+> 🎥 **2-Minute YouTube Walkthrough**: **[https://youtu.be/ZK5TjvlTjY4](https://youtu.be/ZK5TjvlTjY4)** *(1080p MP4 also in [v1.0.0 Release](https://github.com/yufulove/blinkpay-solana-companion/releases/tag/v1.0.0))*
 
 **BlinkPay Check** solves three everyday pain points for retail Solana users before they sign a swap or split a group bill:
 
