@@ -1,0 +1,33 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local SQLite Cache & Logs
+*.db
+*.db-journal
+*.db-wal
+backend/data/
+logs/
+*.log
+
+# Video / Temp Scratch
+demo_video/
+.DS_Store
+Thumbs.db
